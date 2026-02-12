@@ -7,14 +7,14 @@ export default function Footer() {
   return (
     <div className="footer">
       <a
-        href="https://github.com/xdelmo"
+        href="https://github.com/avishkarkurkute"
         target="_blank"
         rel="noopener noreferrer"
       >
         <FontAwesomeIcon icon={faGithubSquare} className="footer--icon" />
       </a>
       <a
-        href="https://www.linkedin.com/in/emanueledelmonte/"
+        href="https://www.linkedin.com/in/avishkar-kurkute-594a57206/"
         target="_blank"
         rel="noopener noreferrer"
       >

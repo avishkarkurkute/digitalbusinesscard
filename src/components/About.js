@@ -5,9 +5,7 @@ export default function About() {
     <div className="about">
       <h3 className="about--title">About</h3>
       <p className="about--paragraph">
-        I am a frontend developer with a particular interest in making things
-        simple and automating daily tasks. I try to keep up with security and
-        best practices, and am always looking for new things to learn.
+        Full-stack developer experienced in Python, React, and cloud technologies. Built financial reporting tools and real-time systems, with strong skills in microservices, APIs, and scalable application development.
       </p>
     </div>
   );
